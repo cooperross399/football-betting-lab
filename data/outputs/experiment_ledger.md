@@ -2,7 +2,7 @@
 
 **A search that runs every week is not twelve tests. It is twelve tests a week, forever.** Correcting today's findings across today's twelve is a lie if twelve more were tested last week. At a nominal 5% threshold roughly one look in twenty clears by chance, so an automated edge-hunter without a cumulative tally does not find edges — it manufactures them on a schedule, with clean intervals and good prose.
 
-**59 distinct hypotheses tested.** Any new 95% interval must be widened by **x1.70** before it means what it says.
+**60 distinct hypotheses tested.** Any new 95% interval must be widened by **x1.70** before it means what it says.
 
 | Search | Hypotheses |
 |:---|---:|
@@ -14,6 +14,7 @@
 | pick-selection-2026-11 | 4 |
 | model-variants | 3 |
 | td-due-list | 2 |
+| model-review-2026-11-29 | 1 |
 
 | # | Search | Hypothesis | Seasons | Tested | Outcome |
 |---:|:---|:---|:---|:---|:---|
@@ -76,6 +77,7 @@
 | 57 | pick-selection-2026-11 | Shrink card probabilities halfway to the devigged market | 2023, 2024, 2025 | 2026-11-22 | -5.5% over 1,224 bets vs baseline -5.2% over 1,282; -1.07u paired, no demonstrated improvement |
 | 58 | pick-selection-2026-11 | Skip games where either club starts a new quarterback | 2023, 2024, 2025 | 2026-11-22 | wrong direction: flagged games +7.9% over 289 bets, others -9.0% over 993; skipping costs 22.84u, no demonstrated improvement |
 | 59 | pick-selection-2026-11 | Closing-line movement toward card picks (diagnostic) | 2023, 2024, 2025 | 2026-11-22 | not measurable: no closing team-market prices matched any baseline pick |
+| 60 | model-review-2026-11-29 | Keep only card picks priced at or better than the devigged fair probability (fair-price screen) | 2023, 2024, 2025 | 2026-11-29 | screened -3.5% over 517 bets vs baseline -5.2% over 1,282; paired +48.99u over 669 games, 95% -0.038 to +0.184 per game; negative in 2023 (-2.69u), fails the pre-registered bar, no demonstrated improvement |
 
 The correction is Bonferroni on the cumulative count — conservative on purpose. Holm and Benjamini-Hochberg need every p-value in hand at once, and this lab's tests arrive one week at a time over a season. A correction that can be computed incrementally and is slightly too wide beats one that is exactly right and cannot be computed until the season is over.
 
