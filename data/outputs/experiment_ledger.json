@@ -625,6 +625,17 @@
         2025
       ],
       "outcome": "not measurable: no closing team-market prices matched any baseline pick"
+    },
+    {
+      "search": "model-review-2026-11-29",
+      "name": "Keep only card picks priced at or better than the devigged fair probability (fair-price screen)",
+      "tested_on": "2026-11-29",
+      "seasons": [
+        2023,
+        2024,
+        2025
+      ],
+      "outcome": "screened -3.5% over 517 bets vs baseline -5.2% over 1,282; paired +48.99u over 669 games, 95% -0.038 to +0.184 per game; negative in 2023 (-2.69u), fails the pre-registered bar, no demonstrated improvement"
     }
   ]
 }
