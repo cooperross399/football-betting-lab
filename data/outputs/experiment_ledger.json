@@ -647,6 +647,17 @@
         2025
       ],
       "outcome": "Does not clear the bar. Paired +11.36u (2023), +4.18u (2024), -9.18u (2025); pooled +6.36u over 669 games, -0.027 to +0.046 per game; no demonstrated edge. Nothing ships. Run 47475241600."
+    },
+    {
+      "search": "model-review-2026-12-07",
+      "name": "H7 rest screen: drop margin picks on the club with 3+ days less rest",
+      "tested_on": "2026-12-08",
+      "seasons": [
+        2023,
+        2024,
+        2025
+      ],
+      "outcome": "Does not clear the bar. Paired +8.00u (2023), +4.44u (2024), -0.53u (2025); pooled +11.91u over 669 games, -0.008 to +0.043 per game; no demonstrated edge. Nothing ships. Run 47981648704."
     }
   ]
 }
