@@ -2,7 +2,7 @@
 
 **A search that runs every week is not twelve tests. It is twelve tests a week, forever.** Correcting today's findings across today's twelve is a lie if twelve more were tested last week. At a nominal 5% threshold roughly one look in twenty clears by chance, so an automated edge-hunter without a cumulative tally does not find edges — it manufactures them on a schedule, with clean intervals and good prose.
 
-**61 distinct hypotheses tested.** Any new 95% interval must be widened by **x1.71** before it means what it says.
+**62 distinct hypotheses tested.** Any new 95% interval must be widened by **x1.71** before it means what it says.
 
 | Search | Hypotheses |
 |:---|---:|
@@ -16,6 +16,7 @@
 | td-due-list | 2 |
 | model-review-2026-11-29 | 1 |
 | model-review-2026-12-04 | 1 |
+| model-review-2026-12-07 | 1 |
 
 | # | Search | Hypothesis | Seasons | Tested | Outcome |
 |---:|:---|:---|:---|:---|:---|
@@ -80,6 +81,7 @@
 | 59 | pick-selection-2026-11 | Closing-line movement toward card picks (diagnostic) | 2023, 2024, 2025 | 2026-11-22 | not measurable: no closing team-market prices matched any baseline pick |
 | 60 | model-review-2026-11-29 | Keep only card picks priced at or better than the devigged fair probability (fair-price screen) | 2023, 2024, 2025 | 2026-11-29 | screened -3.5% over 517 bets vs baseline -5.2% over 1,282; paired +48.99u over 669 games, 95% -0.038 to +0.184 per game; negative in 2023 (-2.69u), fails the pre-registered bar, no demonstrated improvement |
 | 61 | model-review-2026-12-04 | H6 wind screen: drop over picks in games with nflverse wind of 12+ mph | 2023, 2024, 2025 | 2026-12-05 | Does not clear the bar. Paired +11.36u (2023), +4.18u (2024), -9.18u (2025); pooled +6.36u over 669 games, -0.027 to +0.046 per game; no demonstrated edge. Nothing ships. Run 47475241600. |
+| 62 | model-review-2026-12-07 | H7 rest screen: drop margin picks on the club with 3+ days less rest | 2023, 2024, 2025 | 2026-12-08 | Does not clear the bar. Paired +8.00u (2023), +4.44u (2024), -0.53u (2025); pooled +11.91u over 669 games, -0.008 to +0.043 per game; no demonstrated edge. Nothing ships. Run 47981648704. |
 
 The correction is Bonferroni on the cumulative count — conservative on purpose. Holm and Benjamini-Hochberg need every p-value in hand at once, and this lab's tests arrive one week at a time over a season. A correction that can be computed incrementally and is slightly too wide beats one that is exactly right and cannot be computed until the season is over.
 
