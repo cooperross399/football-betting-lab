@@ -1,0 +1,56 @@
+name: Screen Placebo
+
+# Runs H8 in docs/preregistered_screen_placebo.md against the priced
+# 2023-25 card-time ladder rungs that Pick Selection Experiments kept
+# (run 45043102215, artifact `pick-selection-experiments`, to 2027-02-20).
+# Spends NO credits and writes nothing back to the repository.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  screen:
+    name: Screen Placebo
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt && python -m pip install -e .
+
+      - name: Restore the priced rungs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/rungs"
+          gh run download 45043102215 -n pick-selection-experiments -D "$RUNNER_TEMP/rungs"
+          test -s "$RUNNER_TEMP/rungs/nfl_pick_selection_rungs.csv.gz"
+
+      - name: Run the placebo
+        env:
+          PYTHONPATH: src
+        run: |
+          set -euo pipefail
+          python scripts/run_screen_placebo.py \
+            --rungs "$RUNNER_TEMP/rungs/nfl_pick_selection_rungs.csv.gz" | tee -a "$GITHUB_STEP_SUMMARY"
+          cat data/outputs/nfl_screen_placebo.json
+
+      - name: Keep the results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: screen-placebo
+          path: |
+            data/outputs/nfl_screen_placebo.json
+            data/outputs/nfl_screen_placebo.md
+          if-no-files-found: warn
+          retention-days: 90
