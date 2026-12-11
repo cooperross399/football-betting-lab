@@ -658,6 +658,17 @@
         2025
       ],
       "outcome": "Does not clear the bar. Paired +8.00u (2023), +4.44u (2024), -0.53u (2025); pooled +11.91u over 669 games, -0.008 to +0.043 per game; no demonstrated edge. Nothing ships. Run 47981648704."
+    },
+    {
+      "search": "model-review-2026-12-10",
+      "name": "H8 placebo: wind and rest screens beat random drops of the same picks per season (95th percentile)",
+      "tested_on": "2026-12-11",
+      "seasons": [
+        2023,
+        2024,
+        2025
+      ],
+      "outcome": "Neither beats the placebo. Wind +6.36u at the 57.8th percentile (placebo 95th +23.01); rest +11.91u at the 85.4th (95th +15.97). Random drops pass the routine's bar about 20% of the time. Both 2026 rescores withdrawn. Run 48708275707."
     }
   ]
 }
