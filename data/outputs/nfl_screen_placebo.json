@@ -1,0 +1,43 @@
+{
+  "baseline_picks": 1287,
+  "draws": 2000,
+  "seed": 20261210,
+  "screens": {
+    "wind (H6)": {
+      "dropped": {
+        "2023": 27,
+        "2024": 23,
+        "2025": 24
+      },
+      "real_by_season": {
+        "2023": 11.360434782608696,
+        "2024": 4.180909090909092,
+        "2025": -9.18
+      },
+      "real_pooled": 6.361343873517788,
+      "placebo_mean": 3.8852299467534275,
+      "placebo_p95": 23.01162839309204,
+      "real_percentile": 0.5775,
+      "placebo_pass_rate": 0.203,
+      "beats_p95": false
+    },
+    "rest (H7)": {
+      "dropped": {
+        "2023": 8,
+        "2024": 16,
+        "2025": 15
+      },
+      "real_by_season": {
+        "2023": 8.0,
+        "2024": 4.44,
+        "2025": -0.5300000000000002
+      },
+      "real_pooled": 11.91,
+      "placebo_mean": 2.237306741001584,
+      "placebo_p95": 15.966657632222846,
+      "real_percentile": 0.854,
+      "placebo_pass_rate": 0.2015,
+      "beats_p95": false
+    }
+  }
+}
