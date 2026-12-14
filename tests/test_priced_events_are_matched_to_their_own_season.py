@@ -43,6 +43,7 @@ DOES_NOT_SETTLE = {
     "run_clv.py",                     # compares two prices, settles neither
     "run_allowlist_evidence.py",      # reads settled bets from file
     "run_gameday_card.py",            # today's slate; one season by definition
+    "probe_snapshot_coverage.py",     # counts rows per snapshot phase, settles nothing
     # Joins two price snapshots to ALREADY-SETTLED outcomes on the wager
     # key (event, market, player, selection, line). It never maps an event
     # to a season, so there is no season for it to get wrong.

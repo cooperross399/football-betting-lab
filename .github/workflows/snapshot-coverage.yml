@@ -1,0 +1,45 @@
+name: Snapshot Coverage
+
+# Diagnostic: counts which bought snapshots (card, mid, close) hold team-ladder
+# prices, from the `historical-prices-kept` copy that Pick Selection
+# Experiments made (run 45043102215, to 2027-02-20). Spends NO credits, tests
+# no hypothesis and writes nothing back to the repository.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  coverage:
+    name: Snapshot Coverage
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt && python -m pip install -e .
+
+      - name: Restore the bought prices
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/prices"
+          gh run download 45043102215 -n historical-prices-kept -D "$RUNNER_TEMP/prices"
+          COUNT=$(find "$RUNNER_TEMP/prices" -name '*.json' | wc -l)
+          echo "$COUNT cached response file(s) restored."
+          test "$COUNT" -gt 0
+
+      - name: Count coverage
+        env:
+          PYTHONPATH: src
+        run: |
+          set -euo pipefail
+          python scripts/probe_snapshot_coverage.py --cache "$RUNNER_TEMP/prices" | tee -a "$GITHUB_STEP_SUMMARY"
