@@ -1,12 +1,14 @@
-# NFL card — 2026-12-24
+# NFL card — 2026-12-25
 
 This card is **accumulating evidence, not making recommendations.**
 
 **28 market(s) have a reviewed approval**: `alternate_spread`, `alternate_team_total`, `alternate_total_points`, `anytime_td`, `defensive_interceptions`, `field_goals`, `kicking_points`, `moneyline`, `moneyline_h1`, `pass_attempts`, `pass_completions`, `pass_interceptions`, `pass_longest_completion`, `pass_tds`, `pass_yards`, `reception_longest`, `reception_yards`, `receptions`, `rush_attempts`, `rush_longest`, `rush_yards`, `sacks`, `spread`, `spread_h1`, `tackles_assists`, `team_total`, `total_points`, `total_points_h1`. Every other market is priced, frozen into the forward ledger, and excluded from selection with a stated reason.
 
-## Slate (1 game(s))
+## Slate (3 game(s))
 
-- Houston Texans @ Philadelphia Eagles
+- Buffalo Bills @ Denver Broncos
+- Green Bay Packers @ Chicago Bears
+- Los Angeles Rams @ Seattle Seahawks
 
 ## Selections
 
@@ -16,13 +18,20 @@ Every one of these cleared an approved market, a modelled opinion, its edge thre
 
 | Game | Market | Selection | Line | Price | Book | Edge | Bet down to |
 |:-----|:-------|:----------|-----:|------:|:-----|-----:|------------:|
-| Houston Texans @ Philadelphia Eagles | `alternate_team_total` | away_under | 14.5 | +350 | fanduel | +8.0% | +313 |
+| Los Angeles Rams @ Seattle Seahawks | `total_points` | over | 39 | -102 | lowvig | +15.0% | -146 |
+| Buffalo Bills @ Denver Broncos | `alternate_team_total` | away_under | 20.5 | +350 | draftkings | +12.6% | +248 |
+| Los Angeles Rams @ Seattle Seahawks | `alternate_team_total` | away_over | 23.5 | +295 | draftkings | +12.5% | +215 |
+| Green Bay Packers @ Chicago Bears | `total_points` | under | 48 | -102 | lowvig | +8.5% | -112 |
+| Los Angeles Rams @ Seattle Seahawks | `alternate_team_total` | home_over | 26.5 | +215 | fanduel | +7.7% | +200 |
+| Buffalo Bills @ Denver Broncos | `alternate_spread` | away | -8.5 | +230 | fanduel | +6.9% | +221 |
 
-**Too far from the market.** 87 selection(s) on 1 game(s) (Houston Texans @ Philadelphia Eagles) were dropped because an answer to the same question carried an edge above 15%. The model sits far from every book there, which usually means news it does not have, so the card takes no side on that question.
+**Too far from the market.** 106 selection(s) on 2 game(s) (Buffalo Bills @ Denver Broncos, Green Bay Packers @ Chicago Bears) were dropped because an answer to the same question carried an edge above 15%. The model sits far from every book there, which usually means news it does not have, so the card takes no side on that question.
 
-**Edge floor.** 3 selection(s) on the kept side cleared their market's threshold but not 6%, and were not selected: the card selects only edges strictly above 6%.
+**Edge floor.** 33 selection(s) on the kept side cleared their market's threshold but not 6%, and were not selected: the card selects only edges strictly above 6%.
 
-**One pick per question.** 10 selection(s) cleared every bar but were other rungs of a question the card already answers, and were not selected: each game's margin, total and team totals carry only their largest edge.
+**One pick per question.** 117 selection(s) cleared every bar but were other rungs of a question the card already answers, and were not selected: each game's margin, total and team totals carry only their largest edge.
+
+**Picks per game.** 1 selection(s) were dropped to keep each game to its 3 largest edges.
 
 Player props are priced and tracked and **cannot produce a selection**. Inactives are declared about ninety minutes before kickoff and no available feed publishes them, so no player can be confirmed active. This is a missing source, not a judgement about any market's value.
 
@@ -37,28 +46,30 @@ An excluded market is never a pass, an avoid, or a no-value call. Those are genu
 
 ## The accounting identity
 
-`priced 5,475 = no_opinion 368 + unparseable 0 + ambiguous 0 + opinions 5,107 — reconciles.`
+`priced 17,903 = no_opinion 1,117 + unparseable 0 + ambiguous 0 + opinions 16,786 — reconciles.`
 
 Where the opinions did not go:
 
-- 138 x no fitted rate for `reception_yards`
-- 103 x no fitted rate for `receptions`
-- 29 x no fitted rate for `reception_longest`
-- 20 x `moneyline_h1` needs the first-half model, which is not in force — see the recorded verdict
-- 20 x `spread_h1` needs the first-half model, which is not in force — see the recorded verdict
-- 20 x `total_points_h1` needs the first-half model, which is not in force — see the recorded verdict
-- 19 x no fitted rate for `anytime_td`
-- 10 x player not on a current roster
-- 6 x no fitted rate for `sacks`
-- 3 x no fitted rate for `defensive_interceptions`
+- 295 x no fitted rate for `reception_yards`
+- 204 x no fitted rate for `receptions`
+- 109 x no fitted rate for `rush_yards`
+- 108 x no fitted rate for `anytime_td`
+- 61 x no fitted rate for `rush_attempts`
+- 60 x `moneyline_h1` needs the first-half model, which is not in force — see the recorded verdict
+- 60 x `spread_h1` needs the first-half model, which is not in force — see the recorded verdict
+- 60 x `total_points_h1` needs the first-half model, which is not in force — see the recorded verdict
+- 50 x player not on a current roster
+- 44 x no fitted rate for `reception_longest`
 
 ## Forward evidence
 
-5,107 opinion(s) frozen for 2026-12-24; 936,579 row(s) in the settled ledger.
+16,786 opinion(s) frozen for 2026-12-25; 941,686 row(s) in the settled ledger.
 
 Frozen before kickoff, settled after, never repriced. Historical prices can be bought later; forward evidence cannot be back-dated.
 
 > Calibration fitted on 2023-2025, covering 17 market(s), frozen beside every raw probability.
+
+> Settled 1 snapshot day(s) into the ledger this run.
 
 ## TD Due List
 
@@ -70,8 +81,4 @@ Availability checked against the injury report and weekly roster; Out, Doubtful 
 
 | Player | Team | Opp | Kickoff | Last season | Drought (bar) | 1 in N for him | Status | Best price |
 |:--|:--|:--|:--|--:|:--|--:|:--|:--|
-| Dallas Goedert | PHI | HOU | 20:15 ET | 11 TD, 53% of games | 8 (4) | 1 in 445 | — | +550 (draftkings) |
-
-Removed, not playing this week (injury report and weekly roster):
-
-- David Montgomery (HOU): on a reserve list (injured reserve or similar)
+| Colby Parkinson | LA | SEA | 20:15 ET | 8 TD, 43% of games | 7 (5) | 1 in 50 | — | +380 (betmgm) |
